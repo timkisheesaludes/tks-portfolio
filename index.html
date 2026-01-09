@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#fbfbfb" />
+  <meta name="description" content="Tim Kishee C. Saludes — UI/UX Web and Mobile Designer Portfolio" />
+  <title>Tim Kishee C. Saludes — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Background texture (minimal, inspired by the reference image’s light doodle vibe) -->
+  <div class="bg-texture" aria-hidden="true"></div>
+
+  <header class="header" id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="container header__inner">
+      <a class="brand" href="#top" aria-label="Go to top">
+        <span class="brand__mark" aria-hidden="true"><img class="brand__logo" src="assets/img/logo.png" alt="" loading="lazy"></span>
+        <span class="brand__text">Tim Saludes</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">
+          <span class="nav__toggleIcon" aria-hidden="true"></span>
+          <span class="sr-only">Open menu</span>
+        </button>
+
+        <ul class="nav__menu" id="navMenu">
+          <li><a class="nav__link" href="#about">About</a></li>
+          <li><a class="nav__link" href="#skills">Skills</a></li>
+          <li><a class="nav__link" href="#work">Work</a></li>
+          <li><a class="nav__link" href="#gallery">Gallery</a></li>
+          <li><a class="nav__link" href="#goals">Goals</a></li>
+          <li><a class="nav__link" href="#contact">Contact</a></li>
+</ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="section hero">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow">UI/UX • Web • Mobile</p>
+          <h1 class="hero__title">
+            Tim Kishee C. Saludes
+            <span class="hero__titleAccent">UI/UX Designer</span>
+          </h1>
+
+          <p class="hero__subtitle">
+            UI/UX Web and Mobile Designer • IT Field • 4th Year BSIT Student at
+            <strong>LSPU Santa Cruz Main Campus</strong>
+          </p>
+
+          <div class="hero__meta">
+            <div class="pill">
+              <span class="dot dot--teal" aria-hidden="true"></span>
+              Santa Cruz, Laguna
+            </div>
+            <div class="pill">
+              <span class="dot dot--clay" aria-hidden="true"></span>
+              Born Jan 11, 2002
+            </div>
+          </div>
+
+          <div class="hero__actions">
+            <a class="btn" href="#work">View projects</a>
+            <a class="btn btn--ghost" href="#contact">Contact</a>
+            <a class="btn btn--soft" href="assets/TimKishee_Saludes_Resume.pdf" target="_blank" rel="noreferrer">Resume (PDF)</a>
+          </div>
+
+          <div class="social">
+            <!-- Replace # with your actual links -->
+            <a class="chip" href="https://www.behance.net/kisheesaludes" target="_blank" rel="noreferrer">
+              <span aria-hidden="true">✦</span> Behance
+            </a>
+            <a class="chip" href="" target="_blank" rel="noreferrer">
+              <span aria-hidden="true">⌁</span> Figma
+            </a>
+            <a class="chip" href="https://github.com/timkisheesaludes" target="_blank" rel="noreferrer">
+              <span aria-hidden="true">⧉</span> GitHub
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__card" role="region" aria-label="Highlights">
+          <div class="card">
+
+            <div class="avatarRow">
+              <img class="avatar" src="assets/img/profile/profile.jpg" alt="Portrait of Tim Kishee C. Saludes" loading="lazy" />
+              <div class="avatarRow__text">
+                <p class="avatarRow__name">Tim Kishee C. Saludes</p>
+                <p class="avatarRow__role muted">UI/UX Web and Mobile Designer</p>
+              </div>
+            </div>
+            <div class="card__top">
+              <p class="card__kicker">What I love designing</p>
+              <h2 class="card__title">Web, mobile & visual layouts</h2>
+            </div>
+
+            <ul class="list">
+              <li class="list__item">
+                <span class="list__icon" aria-hidden="true">🖥️</span>
+                Web & mobile UI/UX screens
+              </li>
+              <li class="list__item">
+                <span class="list__icon" aria-hidden="true">💌</span>
+                Freelancer Invitations & photobooth layouts
+              </li>
+              <li class="list__item">
+                <span class="list__icon" aria-hidden="true">📷</span>
+                Mobile photography & editing (Photoshop/Lightroom)
+              </li>
+            </ul>
+</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">About</h2>
+          <p class="section__desc">
+            I’m an aspiring UI/UX designer who enjoys turning ideas into clear,
+            friendly interfaces. I like modern minimal layouts with a playful touch.
+          </p>
+        </div>
+
+        <div class="grid-1">
+          <div class="card card--flat reveal">
+            <h3 class="card__titleSm">Background</h3>
+            <p class="muted">
+              IT Field — currently a 4th Year BSIT student at LSPU Santa Cruz Main Campus.
+              I’m based in Santa Cruz, Laguna.
+            </p>
+
+            <div class="divider"></div>
+
+            <h3 class="card__titleSm">Design focus</h3>
+            <p class="muted">
+              I focus on UI/UX for web and mobile, plus layout design for invitations and photobooth templates.
+              Photography and editing are my creative hobbies.
+            </p>
+          </div>
+<div class="facts__row">
+                <dt>Location</dt><dd>Santa Cruz, Laguna</dd>
+              </div>
+              <div class="facts__row">
+                <dt>Birthdate</dt><dd>January 11, 2002</dd>
+              </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Skills</h2>
+          <p class="section__desc">
+            UI/UX design, layout work, and front-end basics — focused on clarity and consistency.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card reveal">
+            <h3 class="card__titleSm">UI/UX</h3>
+            <ul class="bullets">
+              <li><strong>Figma UI/UX</strong> — wireframes, prototypes, UI screens</li>
+              <li><strong>User flows</strong> — simple, readable steps</li>
+              <li><strong>Design system basics</strong> — spacing, components, consistency</li>
+            </ul>
+          </div>
+
+          <div class="card reveal">
+            <h3 class="card__titleSm">Front-end</h3>
+            <ul class="bullets">
+              <li><strong>HTML</strong> — clean structure & semantic layout</li>
+              <li><strong>CSS</strong> — responsive styling & modern UI</li>
+              <li><strong>JavaScript</strong> — interactions & simple UI logic</li>
+            </ul>
+          </div>
+
+          <div class="card reveal">
+            <h3 class="card__titleSm">Creative</h3>
+            <ul class="bullets">
+              <li><strong>Photoshop</strong> — layouts & editing</li>
+              <li><strong>Lightroom</strong> — photo color & tone</li>
+              <li><strong>Canva</strong> — quick design & templates</li>
+              <li><strong>Mobile photography</strong> — composition & editing workflow</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Selected work</h2>
+          <p class="section__desc">
+            A few projects and layout designs I enjoy building.
+          </p>
+        </div>
+
+        <div class="filters reveal" role="toolbar" aria-label="Project filters">
+          <button class="chip chip--filter is-active" type="button" data-filter="all">All</button>
+          <button class="chip chip--filter" type="button" data-filter="uiux">UI/UX</button>
+          <button class="chip chip--filter" type="button" data-filter="web">Web</button>
+          <button class="chip chip--filter" type="button" data-filter="mobile">Mobile</button>
+          <button class="chip chip--filter" type="button" data-filter="layout">Invitations/Layout</button>
+        </div>
+
+                        <div class="projects" id="projectsGrid">
+          
+          <article class="project reveal" data-tags="layout">
+            <div class="project__thumb">
+              <div class="thumb__frame thumb__frame--img">
+                <img class="thumb__img" src="assets/img/projects/replica.jpg" alt="Photobooth layouts and 360 video layouts thumbnail" loading="lazy">
+              </div>
+            </div>
+            <div class="project__body">
+              <h3 class="project__title">Replica Photobooth — Layout Artist</h3>
+              <p class="muted">Photobooth layout designs for events (work/experience).</p>
+              <div class="tags">
+                <span class="tag">Layout</span>
+              </div>
+              <button class="link" type="button" data-modal="replica">View details →</button>
+            </div>
+          </article>
+
+          <article class="project reveal" data-tags="layout">
+            <div class="project__thumb">
+              <div class="thumb__frame thumb__frame--img">
+                <img class="thumb__img" src="assets/img/projects/invites.jpg" alt="Invitation layouts thumbnail" loading="lazy">
+              </div>
+            </div>
+            <div class="project__body">
+              <h3 class="project__title">Invitation Layouts (Digital Image & Video)</h3>
+              <p class="muted">Digital invitation layouts and video animation style samples.</p>
+              <div class="tags">
+                <span class="tag">Layout</span>
+              </div>
+              <button class="link" type="button" data-modal="invites">View details →</button>
+            </div>
+          </article>
+
+<article class="project reveal" data-tags="uiux web mobile layout">
+            <div class="project__thumb">
+              <div class="thumb__frame thumb__frame--img">
+                <img class="thumb__img" src="assets/img/projects/niana.png" alt="NIANA SARRY invitation thumbnail" loading="lazy">
+              </div>
+            </div>
+            <div class="project__body">
+              <h3 class="project__title">NIANA SARRY – Invitation (Web & Mobile)</h3>
+              <p class="muted">Invitation design with clean hierarchy and responsive layout.</p>
+              <div class="tags">
+                <span class="tag">UI/UX</span><span class="tag">Web</span><span class="tag">Mobile</span><span class="tag">Layout</span>
+              </div>
+              <button class="link" type="button" data-modal="niana">View details →</button>
+            </div>
+          </article>
+
+          <article class="project reveal" data-tags="uiux web mobile layout">
+            <div class="project__thumb">
+              <div class="thumb__frame thumb__frame--img">
+                <img class="thumb__img" src="assets/img/projects/wedding.png" alt="Wedding invitation thumbnail" loading="lazy">
+              </div>
+            </div>
+            <div class="project__body">
+              <h3 class="project__title">Wedding Invitation – Mylene & Jerick</h3>
+              <p class="muted">Web/mobile invitation concept with RSVP flow and readable details.</p>
+              <div class="tags">
+                <span class="tag">UI/UX</span><span class="tag">Web</span><span class="tag">Mobile</span><span class="tag">Layout</span>
+              </div>
+              <button class="link" type="button" data-modal="wedding">View details →</button>
+            </div>
+          </article>
+
+          <article class="project reveal" data-tags="uiux web mobile">
+            <div class="project__thumb">
+              <div class="thumb__frame thumb__frame--img">
+                <img class="thumb__img" src="assets/img/projects/probeauty.png" alt="Pro Beauty Curves thumbnail" loading="lazy">
+              </div>
+            </div>
+            <div class="project__body">
+              <h3 class="project__title">Pro Beauty – Curves (Web & Mobile)</h3>
+              <p class="muted">UI/UX exploration for a beauty brand with modern, clean screens.</p>
+              <div class="tags">
+                <span class="tag">UI/UX</span><span class="tag">Web</span><span class="tag">Mobile</span>
+              </div>
+              <button class="link" type="button" data-modal="probeauty">View details →</button>
+            </div>
+          </article>
+
+          <article class="project reveal" data-tags="uiux web mobile layout">
+            <div class="project__thumb">
+              <div class="thumb__frame thumb__frame--img">
+                <img class="thumb__img" src="assets/img/projects/ryle.png" alt="Ryle Turns 6 invitation thumbnail" loading="lazy">
+              </div>
+            </div>
+            <div class="project__body">
+              <h3 class="project__title">Ryle Turns 6 – Invitation (Web & Mobile)</h3>
+              <p class="muted">Birthday invitation UI concept with playful layout and clarity.</p>
+              <div class="tags">
+                <span class="tag">UI/UX</span><span class="tag">Web</span><span class="tag">Mobile</span><span class="tag">Layout</span>
+              </div>
+              <button class="link" type="button" data-modal="ryle">View details →</button>
+            </div>
+          </article>
+
+          <article class="project reveal" data-tags="uiux web mobile">
+            <div class="project__thumb">
+              <div class="thumb__frame thumb__frame--img">
+                <img class="thumb__img" src="assets/img/projects/cubic.png" alt="Cubic Bean project thumbnail" loading="lazy">
+              </div>
+            </div>
+            <div class="project__body">
+              <h3 class="project__title">Cubic Bean – Web & Mobile Design</h3>
+              <p class="muted">Cafe/brand UI with strong hierarchy, spacing, and friendly flow.</p>
+              <div class="tags">
+                <span class="tag">UI/UX</span><span class="tag">Web</span><span class="tag">Mobile</span>
+              </div>
+              <button class="link" type="button" data-modal="cubic">View details →</button>
+            </div>
+          </article>
+
+          <article class="project reveal" data-tags="uiux web">
+            <div class="project__thumb">
+              <div class="thumb__frame thumb__frame--img">
+                <img class="thumb__img" src="assets/img/projects/etindahan.png" alt="E-Tindahan website thumbnail" loading="lazy">
+              </div>
+            </div>
+            <div class="project__body">
+              <h3 class="project__title">E‑Tindahan Website</h3>
+              <p class="muted">E-commerce style web UI with product focus and clean navigation.</p>
+              <div class="tags">
+                <span class="tag">UI/UX</span><span class="tag">Web</span>
+              </div>
+              <button class="link" type="button" data-modal="etindahan">View details →</button>
+            </div>
+          </article>
+
+          <article class="project reveal" data-tags="uiux mobile">
+            <div class="project__thumb">
+              <div class="thumb__frame thumb__frame--img">
+                <img class="thumb__img" src="assets/img/projects/kopicat.png" alt="Kopi Cat mobile app thumbnail" loading="lazy">
+              </div>
+            </div>
+            <div class="project__body">
+              <h3 class="project__title">Kopi Cat – Restaurant Mobile App</h3>
+              <p class="muted">Mobile UI for a restaurant app: menu browsing, ordering, and flow.</p>
+              <div class="tags">
+                <span class="tag">UI/UX</span><span class="tag">Mobile</span>
+              </div>
+              <button class="link" type="button" data-modal="kopicat">View details →</button>
+            </div>
+          </article>
+
+          <article class="project reveal" data-tags="uiux mobile">
+            <div class="project__thumb">
+              <div class="thumb__frame thumb__frame--img">
+                <img class="thumb__img" src="assets/img/projects/sakura.png" alt="Sakura Care mobile app thumbnail" loading="lazy">
+              </div>
+            </div>
+            <div class="project__body">
+              <h3 class="project__title">Sakura Care – Mobile App UI/UX</h3>
+              <p class="muted">Mobile app UI concept with calm layout, spacing, and readable screens.</p>
+              <div class="tags">
+                <span class="tag">UI/UX</span><span class="tag">Mobile</span>
+              </div>
+              <button class="link" type="button" data-modal="sakura">View details →</button>
+            </div>
+          </article>
+</div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Photography & Editing</h2>
+          <p class="section__desc">
+            A small selection from my hobby shoots and edits.
+          </p>
+        </div>
+
+        <div class="gallery">
+<div class="gallery__group reveal">
+            <h3 class="gallery__title">Photography</h3>
+            <div class="gallery__grid">
+
+              <button class="gimg" type="button" data-img="assets/img/photography/photo-01.jpg" aria-label="Open photo 1"><img src="assets/img/photography/photo-01.jpg" alt="Nature photo 1" loading="lazy"></button>
+              <button class="gimg" type="button" data-img="assets/img/photography/photo-05.jpg" aria-label="Open photo 2"><img src="assets/img/photography/photo-05.jpg" alt="Nature photo 2" loading="lazy"></button>
+              <button class="gimg" type="button" data-img="assets/img/photography/photo-11.jpg" aria-label="Open photo 3"><img src="assets/img/photography/photo-11.jpg" alt="Nature photo 3" loading="lazy"></button>
+              <button class="gimg" type="button" data-img="assets/img/photography/photo-12.jpg" aria-label="Open photo 4"><img src="assets/img/photography/photo-12.jpg" alt="Nature photo 4" loading="lazy"></button>
+            </div>
+          </div>
+
+          <div class="gallery__group reveal">
+            <h3 class="gallery__title">Editing</h3>
+            <div class="gallery__grid">
+              <button class="gimg" type="button" data-img="assets/img/editing/edit-01.jpg" aria-label="Open edit 1"><img src="assets/img/editing/edit-01.jpg" alt="Editing sample 1" loading="lazy"></button>
+              <button class="gimg" type="button" data-img="assets/img/editing/edit-02.jpg" aria-label="Open edit 2"><img src="assets/img/editing/edit-02.jpg" alt="Editing sample 2" loading="lazy"></button>
+              <button class="gimg" type="button" data-img="assets/img/editing/edit-03.jpg" aria-label="Open edit 3"><img src="assets/img/editing/edit-03.jpg" alt="Editing sample 3" loading="lazy"></button>
+              <button class="gimg" type="button" data-img="assets/img/editing/edit-04.jpg" aria-label="Open edit 4"><img src="assets/img/editing/edit-04.jpg" alt="Editing sample 4" loading="lazy"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <dialog class="modal modal--img" id="imgModal">
+      <div class="modal__inner">
+        <div class="modal__head">
+          <h3 class="modal__title" id="imgModalTitle">Preview</h3>
+          <button class="modal__close" id="imgModalClose" type="button" aria-label="Close">✕</button>
+        </div>
+        <div class="modal__content">
+          <img id="imgModalImg" class="modal__img" alt="Full preview">
+        </div>
+      </div>
+    </dialog>
+
+    <!-- GOALS -->
+    <section class="section" id="goals">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Goals</h2>
+          <p class="section__desc">
+            What I’m working toward as I grow as a designer and developer.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card reveal">
+            <h3 class="card__titleSm">🎓 Finish BSIT</h3>
+            <p class="muted">Complete my BSIT degree and strengthen my foundation in IT and development.</p>
+          </div>
+          <div class="card reveal">
+            <h3 class="card__titleSm">🎯 Learn more design</h3>
+            <p class="muted">Explore deeper graphic design principles and improve my visual storytelling.</p>
+          </div>
+          <div class="card reveal">
+            <h3 class="card__titleSm">⚡ Improve in web</h3>
+            <p class="muted">Adapt faster, practice more, and keep improving in modern web design.</p>
+          </div>
+        </div>
+
+     
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Contact</h2>
+          <p class="section__desc">
+            Want to collaborate or ask about my work?
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card reveal">
+            <h3 class="card__titleSm">Links</h3>
+
+            <div class="linklist">
+              <a class="linklist__item" href="https://www.behance.net/kisheesaludes" target="_blank" rel="noreferrer">
+                <span>Behance</span><span aria-hidden="true">↗</span>
+              </a>
+        
+              <a class="linklist__item" href="https://github.com/timkisheesaludes" target="_blank" rel="noreferrer">
+                <span>GitHub</span><span aria-hidden="true">↗</span>
+              </a>
+            </div>
+</div>
+
+          <div class="card reveal">
+            <h3 class="card__titleSm">Quick contact</h3>
+            <p class="muted">
+              Prefer email? Click the button and send me a message — I’ll reply as soon as I can.
+            </p>
+            <div class="hero__actions" style="margin:0;">
+              <button class="btn" id="emailBtn2" type="button">Email me</button>
+              <a class="btn btn--soft" href="assets/TimKishee_Saludes_Resume.pdf" target="_blank" rel="noreferrer">Resume (PDF)</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p class="muted">© <span id="year"></span> Tim Kishee C. Saludes</p>
+      </div>
+    </footer>
+
+    <!-- MODAL -->
+    <dialog class="modal" id="modal">
+      <div class="modal__inner">
+        <div class="modal__head">
+          <h3 class="modal__title" id="modalTitle">Project</h3>
+          <button class="modal__close" id="modalClose" type="button" aria-label="Close">
+            ✕
+          </button>
+        </div>
+        <div class="modal__content">
+          <p class="muted" id="modalBody"></p>
+          <div class="modal__actions">
+            <a class="btn btn--soft" id="modalLink" href="#" target="_blank" rel="noreferrer">
+              Open project link
+            </a>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
